@@ -761,6 +761,14 @@
           </div>
           <span class="work-item-arrow">↗</span>
         </a>
+        <a class="work-item" href="https://docs-readiness-checker.lovable.app" target="_blank">
+          <div class="work-item-left">
+            <p class="work-item-type">Documentation tooling · AI readiness</p>
+            <p class="work-item-title">Docs Readiness Checker</p>
+            <p class="work-item-desc">A browser tool that flags Markdown structure that breaks AI search and AI agents, and explains why each finding matters. Its six rules come from the checklist I wrote for SupportBrain.</p>
+          </div>
+          <span class="work-item-arrow">↗</span>
+        </a>
         <a class="work-item" href="https://nbaapi-docs.netlify.app/" target="_blank">
           <div class="work-item-left">
             <p class="work-item-type">Documentation · Open source</p>
@@ -822,6 +830,26 @@
           <span class="tool-tag">Information architecture</span>
           <span class="tool-tag">AI retrieval</span>
           <span class="tool-tag">Python</span>
+        </div>
+      </div>
+
+      <div class="work-full-item" data-category="docs">
+        <div class="wfi-header">
+          <div>
+            <p class="wfi-type">Documentation tooling · AI readiness</p>
+            <p class="wfi-title">Docs Readiness Checker</p>
+          </div>
+          <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+            <a class="wfi-link" href="https://docs-readiness-checker.lovable.app" target="_blank">Try it ↗</a>
+            <a class="wfi-link" href="https://github.com/iyissa/docs-readiness-checker" target="_blank">View on GitHub ↗</a>
+          </div>
+        </div>
+        <p class="wfi-desc">Docs now have three readers: people skimming, AI search that indexes pages in chunks, and agents that fetch a page and act on it. Style linters don't check whether a section still makes sense once it's cut loose from the page, so I built a checker that does. It runs six rules, four for chunk safety from my SupportBrain checklist and two for agent readiness, and explains why each finding matters. I wrote six acceptance pages and their expected findings before the build, including a page of near-misses that must pass clean, and cut any rule that flagged good writing. On a real page from my NBA-API docs, it caught 2 of the 12 issues I found by hand, with no false alarms. The build log sorts the other 10 into what patterns can catch in v1.1 and what needs an AI review pass in v2.</p>
+        <div class="wfi-tools">
+          <span class="tool-tag">Markdown / MDX</span>
+          <span class="tool-tag">TypeScript</span>
+          <span class="tool-tag">Lovable</span>
+          <span class="tool-tag">Vitest</span>
         </div>
       </div>
 
